@@ -1,0 +1,23 @@
+# .gitignore
+# Tells Git which files to ignore and never commit to version control.
+# Keeps secrets, local configs, and generated files out of the repository.
+
+# Environment variables — contains real database credentials
+.env
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment folders
+venv/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
